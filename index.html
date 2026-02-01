@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/GQ5maHED</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* Note: Local C:/ paths only work on your PC. Use a URL for others to see it */
+            background: #000 url('file:///C:/Users/Spook/Pictures/gif/Kieanna%20Davis.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ff0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .image-container img {
+            width: 750px;
+            height: auto;
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+            filter: grayscale(50%) contrast(150%);
+        }
+
+        .info-box {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(7, 6, 6, 0.8);
+            border: 1px solid #000000;
+            min-width: 400px;
+            font-size: 1.2em;
+            color: #0b0000; /* Classic hacker green for the scan */
+            text-shadow: 0 0 5px #088208;
+            text-align: left;
+        }
+
+        .text {   
+            margin-top: 20px;
+            font-size: 2.5em;
+            color: #ffffff;
+            text-shadow: 0px 0px 15px #000000, 0px 0px 5px #000;
+            letter-spacing: 4.5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .glitch-text {
+            animation: glitch 1s linear infinite;
+        }
+
+        @keyframes glitch {
+            2% { text-shadow: 2px 0 red, -2px 0 blue; }rgb(221, 221, 221)
+            4% { text-shadow: -2px 0 red, 2px 0 blue; }
+            6% { text-shadow: 2px 0 red, -2px 0 blue; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="file:///C:/Users/Spook/Pictures/gif/Trending%20GIF%20horror%20creepy%20spooky.gif" alt="Spooky Ghoule">
+    </div>
+
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="text glitch-text">Ghoule взломала компания Spooky.</div>
+
+    <div class="info-box" id="terminal">
+        > SYSTEM: BREACH_SUCCESSFUL...<br>
+        > DECRYPTING DATA: <span id="percent">0%</span><br>
+        > STATUS: <span style="color: rgb(0, 0, 0);">TARGET_FLAGGED</span><br>
+        > ACCESS: GRANTED
+    </div>
+
+    <div class="text" style="font-size: 1.5em; color: #080808;">
+        discord.gg/GQ5maHED
+    </div>
+
+    <script>
+        // A special little script to make the percentage climb
+        let count = 0;
+        const percentElement = document.getElementById('percent');
+        const interval = setInterval(() => {
+            count += Math.floor(Math.random() * 5) + 1;
+            if (count >= 100) {
+                percentElement.textContent = "100% - COMPLETED";
+                clearInterval(interval);
+            } else {
+                percentElement.textContent = count + "%";
+            }
+        }, 150);
+    </script>
+
+</body>
+</html>
